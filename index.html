@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Odin form</title>
+    <link rel="icon" href="images/odin-lined.png" type="image/png" width="16" height="16">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,17 +21,59 @@
     <div class="content">
         <!-- for some text to explain what the form is for -->
         <div class="description">
-
+                <p>This is not a real online service! You know you need something like this in your life to help you realize your
+                deepest dreams.</p>
+                <p>Sign up <em>now</em> to get started.</p> 
+                
+                <p class="prompt">You <em>know</em> you want to.</p>
         </div>
 
         <!-- the form container -->
         <div class="form-container">
+            <h2>Let's do this!</h2>
+            <form action="" method="post">
+                <div class="row">
+                    <div class="input-wrapper">
+                        <label for="name">First Name</label>
+                        <input type="text" name="name" id="name">
+                    </div>
 
+                    <div class="input-wrapper">
+                        <label for="name">Last Name</label>
+                        <input type="text" name="name" id="name">
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="input-wrapper">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email">
+                    </div>
+
+                    <div class="input-wrapper">
+                        <label for="phone">Phone</label>
+                        <input type="tel" name="phone" id="phone">
+                    </div>
+
+                </div>
+
+                <div class="row">
+                    <div class="input-wrapper">
+                        <label for="password">Password</label>
+                        <input type="password" name="password" id="password">
+                    </div>
+                    <div class="input-wrapper">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" name="confirm-password" id="confirm-password">
+                    </div>
+                </div>
+            </form>
         </div>
 
         <!-- the action div (create account or log in) -->
         <div class="action">
-
+            <button class="create-account" type="submit">Create Account</button>
+            <p>Already have an account? <a>Log in</a></p>
         </div>
     </div>
 </body>
