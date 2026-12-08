@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Odin form</title>
-    <link rel="icon" href="images/odin-lined.png" type="image/png" width="16" height="16">
+    <title>ODIN form</title>
+    <link rel="icon" href="images/odin-lined.png" type="image/png">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="side-panel">
         <div class="logo">
@@ -14,57 +16,60 @@
             <h1>ODIN</h1>
         </div>
         <div class="credits">
-            <p>Photo by <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA">Halie West</a> on <a href="https://unsplash.com/">Unsplash</a></p>
+            <p>Photo by <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA">Halie
+                    West</a> on <a href="https://unsplash.com/">Unsplash</a></p>
         </div>
     </div>
     <!-- the main content -->
     <div class="content">
         <!-- for some text to explain what the form is for -->
         <div class="description">
-                <p>This is not a real online service! You know you need something like this in your life to help you realize your
+            <p>This is not a real online service! You know you need something like this in your life to help you realize
+                your
                 deepest dreams.</p>
-                <p>Sign up <em>now</em> to get started.</p> 
-                
-                <p class="prompt">You <em>know</em> you want to.</p>
+            <p>Sign up <em>now</em> to get started.</p>
+
+            <p class="prompt">You <em>know</em> you want to.</p>
         </div>
 
         <!-- the form container -->
         <div class="form-container">
             <h2>Let's do this!</h2>
-            <form action="" method="post">
+
+            <form id="signup-form" action="#" method="POST">
+                <!-- the page breaks when reloading, change method to GET to fix it -->
                 <div class="row">
                     <div class="input-wrapper">
                         <label for="name">First Name</label>
-                        <input type="text" name="name" id="name">
+                        <input type="text" name="name" id="name" required>
                     </div>
 
                     <div class="input-wrapper">
                         <label for="name">Last Name</label>
-                        <input type="text" name="name" id="name">
+                        <input type="text" name="name" id="name" required>
                     </div>
                 </div>
-                
+
                 <div class="row">
                     <div class="input-wrapper">
                         <label for="email">Email</label>
-                        <input type="email" name="email" id="email">
+                        <input type="email" name="email" id="email" required>
                     </div>
 
                     <div class="input-wrapper">
                         <label for="phone">Phone</label>
-                        <input type="tel" name="phone" id="phone">
+                        <input type="tel" name="phone" id="phone" required>
                     </div>
-
                 </div>
 
                 <div class="row">
                     <div class="input-wrapper">
                         <label for="password">Password</label>
-                        <input type="password" name="password" id="password">
+                        <input type="password" name="password" id="password" required>
                     </div>
                     <div class="input-wrapper">
                         <label for="confirm-password">Confirm Password</label>
-                        <input type="password" name="confirm-password" id="confirm-password">
+                        <input type="password" name="confirm-password" id="confirm-password" required>
                     </div>
                 </div>
             </form>
@@ -72,9 +77,10 @@
 
         <!-- the action div (create account or log in) -->
         <div class="action">
-            <button class="create-account" type="submit">Create Account</button>
+            <button class="create-account" type="submit" form="signup-form">Create Account</button>
             <p>Already have an account? <a>Log in</a></p>
         </div>
     </div>
 </body>
+
 </html>

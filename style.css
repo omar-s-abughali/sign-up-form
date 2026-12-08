@@ -134,7 +134,7 @@ body {
 
 form .row .input-wrapper {
     width: 230px;
-    
+
     display: flex;
     flex-direction: column;
 }
@@ -164,6 +164,12 @@ form .row .input-wrapper {
 
 .row .input-wrapper>input:focus {
     border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 0.25);
+}
+
+.row .input-wrapper>:user-invalid{
+    border-color: #dc2626;
     outline: none;
     box-shadow: 0 1px 4px rgb(0 0 0 / 0.25);
 }
